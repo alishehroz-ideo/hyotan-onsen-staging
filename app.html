@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><link rel="icon" href="assets/icon-32.png"><link rel="apple-touch-icon" href="assets/icon-180.png"><title>ひょうたん温泉 ｜ 湯めぐりパズル</title>
+<link rel="stylesheet" href="style.css?v=gb1">
+<main><header><button onclick="picker()" aria-label="ステージ選択"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg></button><h1><svg viewBox="0 0 60 68"><g transform="rotate(23 30 34)" stroke-width="4"><path d="M30 10Q42 0 40 6M30 10C9 7 15 25 19 27Q23 30 15 34C-9 50 14 65 30 63S66 51 45 34Q37 30 41 26C49 14 39 8 30 10Z"/><path d="M19 48Q30 57 41 48M24 44q-4-4 0-9M31 45q-4-4 0-10M38 44q-4-4 0-9M18 29h24l10-6-10 6 12 6" stroke-width="3"/></g></svg>ひょうたん温泉<small>別府・鉄輪　湯めぐりパズル</small></h1><button onclick="help()" aria-label="遊び方">？</button></header>
+<div class="bar"><span>第 <b id="stage"></b> 湯</span><span>今 <b id="temp"></b>℃</span><span><b id="count"></b></span><span><b id="moves"></b> 手</span></div>
+<div id="goal"></div><div class="scene"><div class="art"><div class="tag">源泉 100℃</div><button id="music" onclick="spa.panel()">♪ 音あり</button></div><canvas width="1000" height="780" aria-label="竹をタップして回転"></canvas><div class="art bath"><div id="spout"></div><div id="fall"></div><div class="tag"><em>別府・鉄輪</em>ひょうたん風呂</div></div><canvas id="fx" width="1000" height="1390"></canvas><div id="say"></div></div>
+<div id="tip" aria-live="polite"></div>
+<footer><button onclick="start(n,false)"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></svg>やり直す</button><button onclick="undo()"><svg viewBox="0 0 24 24"><path d="M9 5L3 11l6 6M3 11h11q7 0 7 8"/></svg>一手戻す</button><button class="primary" onclick="hint()"><svg viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg>ヒント</button><button id="next" class="primary" onclick="start(n%1000+1)">次の湯へ　▶</button></footer></main>
+<dialog id="modal"></dialog>
+<script src="gb/hy-env.js?v=1"></script><script src="gb/hy-host.js?v=1"></script><script src="state.js?v=gb1"></script>
+<script src="audio.js?v=gb1"></script>
+<script src="puzzle.js?v=gb1"></script>
+<script src="render.js?v=gb1"></script>
+<script src="interface.js?v=gb1"></script></html>
